@@ -42,6 +42,10 @@
   <strong>Tech stack:</strong> Docker, Traefik, PostgreSQL, TypeScript, NestJS, React, Redis, WebSocket
 </p>
 
+<hr>
+
+## <center> ↳   𝙲𝚕𝚒𝚎𝚗𝚝 𝚠𝚘𝚛𝚔:
+<p>Projects I was hired to build.</p>
 
 <h3>· Dr. Yuri Vasques:</h3>
 
@@ -49,7 +53,8 @@
 <br/>
 
 <p>
-  Website for a gynecologist and obstetrician in Brazil, with topic pages, SEO, self-hosted analytics and LGPD cookie consent. <br><br>
+  <strong>Client:</strong> gynecologist and obstetrician in Brazil <br><br>
+  Hired to build the website, with topic pages, SEO, self-hosted analytics and LGPD cookie consent. <br><br>
   <strong>Tech stack:</strong> Astro, TypeScript, Tailwind CSS, Docker, Nginx, Dokploy
 </p>
 
@@ -60,7 +65,8 @@
 <br/>
 
 <p>
-  Website for an audiovisual production company, served as a static build from a rootless container, with a Content Security Policy generated on every build. <br><br>
+  <strong>Client:</strong> audiovisual production company in Brazil <br><br>
+  Hired to build the website, served as a static build from a rootless container, with a Content Security Policy generated on every build. <br><br>
   <strong>Tech stack:</strong> Astro, TypeScript, Tailwind CSS, Docker, Nginx
 </p>
 
