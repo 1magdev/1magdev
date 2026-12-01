@@ -1,3 +1,10 @@
+## <center> ↳   𝙰𝚋𝚘𝚞𝚝 𝚖𝚎:
+<p>
+  Full-stack developer based in São Paulo, Brazil, focused on <strong>Node.js back-end</strong> and <strong>DevOps</strong>. I have 3 years of experience building SaaS, ERP integrations and real-time applications, from architecture and APIs to CI/CD and deployment. I also ship AI features to production, such as real-time voice assistants, RAG and MCP servers. Graduated in Systems Analysis and Development.
+</p>
+
+<hr>
+
 ## <center> ↳   𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜:
 <h3>· SquareCode Publisher:</h3>
 
@@ -5,8 +12,8 @@
 <br/>
 
 <p>
-  Service that publishes indie apps and games on Google Play: API, client dashboard, review back office and bilingual landing page, with payments, file uploads, audit log and real-time support chat. <br><br>
-  <strong>Tech stack:</strong> TypeScript, Bun, Express, routing-controllers, Prisma, PostgreSQL, WebSocket, Backblaze B2 (S3), React, Vite, Astro, Docker, GitHub Actions
+  Service that reviews and publishes indie apps and games on Google Play, from app submission to payment and release. The API handles Google login, role-based access, multipart uploads sent straight to object storage, malware scanning of builds, idempotent writes, payments and a complete audit log. Live updates use SSE, and support chat runs over WebSocket. Tests run in CI against a real PostgreSQL, including access-control (IDOR) cases. Also includes the client dashboard, review back office and bilingual landing page. <br><br>
+  <strong>Tech stack:</strong> TypeScript, Bun, Express, routing-controllers, Prisma, PostgreSQL, WebSocket, SSE, Backblaze B2 (S3), React, Vite, Astro, Docker, GitHub Actions
 </p>
 
 
@@ -16,30 +23,30 @@
 <br/>
 
 <p>
-  Local-first Android app to track monthly bills, spending and income, with home-screen widgets, recurring entries, spending limits and CSV/JSON export. No sign-up: data stays on the device. <br><br>
-  <strong>Tech stack:</strong> TypeScript, React Native, Expo, SQLite, Drizzle ORM, Kotlin (widgets), GitHub Actions
+  Android app to track monthly bills, spending and income. It is local-first: everything is stored in SQLite on the device, with no sign-up, ads or data collection. It has installments, recurring entries, spending limits with alerts, a monthly dashboard and CSV/JSON export. Native Kotlin widgets let you log an expense from the home screen without opening the app. <br><br>
+  <strong>Tech stack:</strong> TypeScript, React Native, Expo, SQLite, Drizzle ORM, Kotlin, GitHub Actions
 </p>
 
 
-<h3>· Hidenv:</h4>
+<h3>· Hidenv:</h3>
 
 🔗 <strong><a href="https://github.com/1magdev/hidenv.git" target="_blank">Check repository</a></strong>
 <br/>
 
 <p>
-  Hide env files from your agents <br><br>
-  <strong>Tech stack:</strong> Rust, ShellScript
+  Open-source CLI (MIT) that masks secrets in <code>.env</code> files and shell environments before AI agents can read them. It works locally and over SSH, and shows a real value only when explicitly asked. Comes with skills and commands for Claude Code and OpenCode. Written in Rust with no external dependencies. <br><br>
+  <strong>Tech stack:</strong> Rust, Shell
 </p>
 
 
-<h3>· Wordle Real-time PVP:</h4>
+<h3>· Wordle Real-time PVP:</h3>
 
 🔗 <strong><a href="https://github.com/1magdev/wordle-pvp-online.git" target="_blank">Check repository</a></strong>
 <br/>
 
 <p>
-  Online multiplayer word game where players compete in real-time using Wordle-inspired mechanics. <br><br>
-  <strong>Tech stack:</strong> Docker, Traefik, PostgreSQL, TypeScript, NestJS, React, Redis, WebSocket
+  Multiplayer word game where the first player to guess the word wins. Live matches run over WebSockets with hot state in Redis and durable data in PostgreSQL, so guesses never wait on the main database. BullMQ closes matches asynchronously, and one worker thread per channel runs the Twitch chat bot. It reached about 500 users, with spikes of around 100 players joining at once, and was played live by Twitch streamers, including a channel with 145k+ followers. No longer running; the code is kept for reference. <br><br>
+  <strong>Tech stack:</strong> TypeScript, Node.js, Express 5, routing-controllers, Prisma, PostgreSQL, Redis, BullMQ, WebSocket, React, Docker, Traefik
 </p>
 
 <hr>
